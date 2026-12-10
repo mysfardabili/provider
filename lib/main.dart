@@ -33,6 +33,6 @@ class MyApp extends StatelessWidget {
   }
 }
 
-// TODO(Tugas 4 - nilai tambahan): Refactoring challenge.
-// Buat ulang aplikasi yang sama dengan Riverpod, Bloc, atau GetX
-// (sebaiknya di branch/proyek terpisah), lalu bandingkan di laporan.
+// Tugas 4 (nilai tambahan) - Refactoring challenge:
+// Versi Riverpod dari aplikasi ini ada di proyek terpisah
+// PemrogramanMobile-P4-Riverpod, lihat laporan untuk perbandingannya.

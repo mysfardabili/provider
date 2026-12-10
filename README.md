@@ -123,13 +123,13 @@ Buat ulang aplikasi yang sama dengan **Riverpod**, **Bloc**, atau **GetX**, misa
 
 ### Checklist
 
-- [ ] Tugas 1a: `removeItem` di `CartProvider`
-- [ ] Tugas 1b: tombol hapus di `CartScreen`
-- [ ] Tugas 2: badge jumlah barang di AppBar Katalog
-- [ ] Tugas 3: format Rupiah di Katalog dan Keranjang (termasuk total)
-- [ ] Tugas 4 (opsional): versi Riverpod / Bloc / GetX
-- [ ] `flutter analyze` tanpa error
-- [ ] `flutter test` lulus
+- [x] Tugas 1a: `removeItem` di `CartProvider`
+- [x] Tugas 1b: tombol hapus di `CartScreen`
+- [x] Tugas 2: badge jumlah barang di AppBar Katalog
+- [x] Tugas 3: format Rupiah di Katalog dan Keranjang (termasuk total)
+- [x] Tugas 4 (opsional): versi Riverpod (proyek terpisah `PemrogramanMobile-P4-Riverpod`)
+- [x] `flutter analyze` tanpa error
+- [x] `flutter test` lulus (2 widget test)
 
 ## 6. Menguji Aplikasi
 
