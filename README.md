@@ -23,9 +23,9 @@ Package yang dipakai sudah terdaftar di `pubspec.yaml`:
 ## 2. Cara Memulai
 
 ```bash
-# 1. Clone starter ini
-git clone https://github.com/MuhammadIbnuA/PemrogramanMobile-P4-Starter.git
-cd PemrogramanMobile-P4-Starter
+# 1. Clone repository ini
+git clone https://github.com/mysfardabili/provider.git
+cd provider
 
 # 2. Ambil package
 flutter pub get
@@ -34,12 +34,7 @@ flutter pub get
 flutter run -d chrome
 ```
 
-Untuk pengumpulan, buat repository **public** baru di akun GitHub-mu, lalu arahkan remote ke sana:
-
-```bash
-git remote set-url origin https://github.com/<username-kamu>/<nama-repo>.git
-git push -u origin main
-```
+Repository hasil praktikum: <https://github.com/mysfardabili/provider>.
 
 ## 3. Struktur Proyek
 
